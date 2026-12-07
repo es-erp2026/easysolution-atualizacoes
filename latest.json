@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.5",
-  "arquivo": "Easy-Solution-ERP-Instalador-1.0.5.exe",
-  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.5/Easy-Solution-ERP-Instalador-1.0.5.exe",
-  "sha256": "009ef53aad329e5ed915a254e501fcd3b19a4b7e5f7aa360fd0350f40fe6a16c",
-  "tamanho": 75777357,
+  "versao": "1.0.6",
+  "arquivo": "Easy-Solution-ERP-Instalador-1.0.6.exe",
+  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.6/Easy-Solution-ERP-Instalador-1.0.6.exe",
+  "sha256": "34ddc8359909cb21cdfd51fd9be26bec3ce2a731464ef87d772415c0747b3f40",
+  "tamanho": 75725561,
   "data": "2026-12-07",
-  "notas": "Buscar CNPJ (preenche o cliente e a empresa sozinho); cadastrar cliente sem sair do pedido; produtos digitados no pedido entram no cadastro automaticamente",
+  "notas": "PDF do pedido no modelo de nota (moderno); forma de pagamento, transportadora e frete por conta no pedido; tela do pedido fecha ao confirmar; Representada no contas a receber",
   "obrigatoria": false,
   "avisos": []
 }
