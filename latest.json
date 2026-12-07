@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.4",
-  "arquivo": "Easy-Solution-ERP-Instalador-1.0.4.exe",
-  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.4/Easy-Solution-ERP-Instalador-1.0.4.exe",
-  "sha256": "7491cdd55220237e256e4b753788579feef1a412672609df2ba405dc01cf602d",
-  "tamanho": 75726348,
+  "versao": "1.0.5",
+  "arquivo": "Easy-Solution-ERP-Instalador-1.0.5.exe",
+  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.5/Easy-Solution-ERP-Instalador-1.0.5.exe",
+  "sha256": "009ef53aad329e5ed915a254e501fcd3b19a4b7e5f7aa360fd0350f40fe6a16c",
+  "tamanho": 75777357,
   "data": "2026-12-07",
-  "notas": "Leitor do pedido impresso pelo PedidoOK (ex.: MISS FRANCE): todos os itens, referência do fornecedor como código, valor unitário exato e ST",
+  "notas": "Buscar CNPJ (preenche o cliente e a empresa sozinho); cadastrar cliente sem sair do pedido; produtos digitados no pedido entram no cadastro automaticamente",
   "obrigatoria": false,
   "avisos": []
 }
