@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.7",
-  "arquivo": "Easy-Solution-ERP-Instalador-1.0.7.exe",
-  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.7/Easy-Solution-ERP-Instalador-1.0.7.exe",
-  "sha256": "123d7b94323edba093c826e00782df8c027f80f5becd590b7f2582f1f8339fc9",
-  "tamanho": 75710830,
+  "versao": "1.0.8",
+  "arquivo": "Easy-Solution-ERP-Instalador-1.0.8.exe",
+  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.8/Easy-Solution-ERP-Instalador-1.0.8.exe",
+  "sha256": "ec522b27414c020659d2dd341011b5e2c09e30de1ec4613f15938c568bb4452d",
+  "tamanho": 75734373,
   "data": "2026-12-08",
-  "notas": "Novo slogan; marca d'água com a logo da empresa; pedidos cancelados ficam ocultos (botão Exibir pedidos cancelados)",
+  "notas": "Teste grátis de 7 dias para clientes novos; link de download fixo",
   "obrigatoria": false,
   "avisos": []
 }
