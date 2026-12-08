@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.6",
-  "arquivo": "Easy-Solution-ERP-Instalador-1.0.6.exe",
-  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.6/Easy-Solution-ERP-Instalador-1.0.6.exe",
-  "sha256": "34ddc8359909cb21cdfd51fd9be26bec3ce2a731464ef87d772415c0747b3f40",
-  "tamanho": 75725561,
-  "data": "2026-12-07",
-  "notas": "PDF do pedido no modelo de nota (moderno); forma de pagamento, transportadora e frete por conta no pedido; tela do pedido fecha ao confirmar; Representada no contas a receber",
+  "versao": "1.0.7",
+  "arquivo": "Easy-Solution-ERP-Instalador-1.0.7.exe",
+  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.7/Easy-Solution-ERP-Instalador-1.0.7.exe",
+  "sha256": "123d7b94323edba093c826e00782df8c027f80f5becd590b7f2582f1f8339fc9",
+  "tamanho": 75710830,
+  "data": "2026-12-08",
+  "notas": "Novo slogan; marca d'água com a logo da empresa; pedidos cancelados ficam ocultos (botão Exibir pedidos cancelados)",
   "obrigatoria": false,
   "avisos": []
 }
