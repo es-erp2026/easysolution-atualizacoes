@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.9",
-  "arquivo": "Easy-Solution-ERP-Instalador-1.0.9.exe",
-  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.9/Easy-Solution-ERP-Instalador-1.0.9.exe",
-  "sha256": "18231ef5b07a987ee301e56289a40bcbf70b3f15f1358ea09ac62dcae9011274",
-  "tamanho": 75744213,
+  "versao": "1.0.10",
+  "arquivo": "Easy-Solution-ERP-Instalador-1.0.10.exe",
+  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.10/Easy-Solution-ERP-Instalador-1.0.10.exe",
+  "sha256": "15e20d7bb7a7594404c28d83297c8bb3f768a30baece5c453ab629bc976a74f2",
+  "tamanho": 75769746,
   "data": "2026-12-08",
-  "notas": "AGENDA; CONFIGURAÇÕES (EMPRESA, LAYOUT, COLUNAS, ALERTAS, CATÁLOGO); CATÁLOGO EM PDF COM VISUAL NOVO E CAPA; ESTOQUE MÍNIMO COM ALERTA E RELATÓRIO; AÇÕES EM LOTE NOS PRODUTOS; MAIS VENDIDOS; CURVA ABC",
+  "notas": "BOTÃO DE AJUDA (?) MAIS DISCRETO: APARECE NO CANTO DO BOTÃO SÓ AO PASSAR O MOUSE",
   "obrigatoria": false,
   "avisos": []
 }
