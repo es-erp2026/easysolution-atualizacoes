@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.13",
-  "arquivo": "Easy-Solution-ERP-Instalador-1.0.13.exe",
-  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.13/Easy-Solution-ERP-Instalador-1.0.13.exe",
-  "sha256": "a865a9f9a3d0865789a01ddecab139107026ccad6377be4c7f714e8c86c8c8f1",
-  "tamanho": 75774000,
+  "versao": "1.0.14",
+  "arquivo": "Easy-Solution-ERP-Instalador-1.0.14.exe",
+  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.14/Easy-Solution-ERP-Instalador-1.0.14.exe",
+  "sha256": "25c1d7fa4fc9b4021e07ad94bff62f9e373913d2db3c70d2c515c9bb3cb82864",
+  "tamanho": 75772863,
   "data": "2026-12-09",
-  "notas": "PEDIDOS: CAMPO REPRESENTADA (FORNECEDOR SÓ EM CONTAS A PAGAR, COMO FORNECEDOR OU CREDOR); EXEMPLOS ILUSTRADOS COM TELAS PREENCHIDAS; ZOOM DO LAYOUT CORRIGIDO",
+  "notas": "PEDIDO: CAMPO ESCOLHER REPRESENTADA; PDF DO PEDIDO SEM A REPRESENTADA REPETIDA NOS VOLUMES",
   "obrigatoria": false,
   "avisos": []
 }
