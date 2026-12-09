@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.12",
-  "arquivo": "Easy-Solution-ERP-Instalador-1.0.12.exe",
-  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.12/Easy-Solution-ERP-Instalador-1.0.12.exe",
-  "sha256": "3d0bbce99ad3c7b0d16337ddf6b2a10957a44cb9d971f0f9af5c4421036a62b5",
-  "tamanho": 75748519,
+  "versao": "1.0.13",
+  "arquivo": "Easy-Solution-ERP-Instalador-1.0.13.exe",
+  "url": "https://github.com/es-erp2026/easysolution-atualizacoes/releases/download/v1.0.13/Easy-Solution-ERP-Instalador-1.0.13.exe",
+  "sha256": "a865a9f9a3d0865789a01ddecab139107026ccad6377be4c7f714e8c86c8c8f1",
+  "tamanho": 75774000,
   "data": "2026-12-09",
-  "notas": "PDF DO PEDIDO NOVO NO ESTILO NOTA/ROMANEIO (TUDO BRANCO); CAMPO ORDEM DE COMPRA DO CLIENTE NO PEDIDO; ESCOLHA DO MODELO DO PEDIDO EM CONFIGURAÇÕES",
+  "notas": "PEDIDOS: CAMPO REPRESENTADA (FORNECEDOR SÓ EM CONTAS A PAGAR, COMO FORNECEDOR OU CREDOR); EXEMPLOS ILUSTRADOS COM TELAS PREENCHIDAS; ZOOM DO LAYOUT CORRIGIDO",
   "obrigatoria": false,
   "avisos": []
 }
